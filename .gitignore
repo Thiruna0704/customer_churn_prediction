@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# Secrets / environment
+.env
+*.key
+secrets.toml
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+# Raw data can be re-downloaded by run_project.py
+data/raw/
